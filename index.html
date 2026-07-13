@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vada Chennai</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#0b0b0b;
+    font-family:Arial, Helvetica, sans-serif;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding:30px;
+}
+
+.poster{
+    width:620px;
+    background:#1b1b1b;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 0 30px rgba(255,90,0,.4);
+}
+
+/* Hero Section */
+
+.hero{
+    position:relative;
+    height:430px;
+    background:#111;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+}
+
+.hero img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    object-position:center;
+}
+
+.overlay{
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:linear-gradient(
+        to top,
+        rgba(0,0,0,.95),
+        rgba(0,0,0,.15)
+    );
+}
+
+.hero-tag{
+    position:absolute;
+    bottom:20px;
+    left:20px;
+    color:white;
+    font-size:13px;
+    letter-spacing:2px;
+    text-transform:uppercase;
+}
+
+/* Content */
+
+.info{
+    padding:35px;
+    text-align:center;
+}
+
+.title{
+    color:#f2c14e;
+    font-size:48px;
+    font-weight:bold;
+    margin-bottom:10px;
+    letter-spacing:3px;
+}
+
+.tagline{
+    color:#dddddd;
+    font-style:italic;
+    margin-bottom:25px;
+}
+
+.details{
+    text-align:left;
+    width:85%;
+    margin:auto;
+    line-height:2;
+    color:white;
+    font-size:16px;
+}
+
+.details span{
+    color:#f2c14e;
+    font-weight:bold;
+}
+
+button{
+    margin-top:30px;
+    padding:15px 40px;
+    border:none;
+    border-radius:30px;
+    background:#f2c14e;
+    color:#111;
+    font-size:17px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#ffb703;
+    transform:scale(1.05);
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="poster">
+
+    <div class="hero">
+
+        <!-- Place vada-hero.jpg in the same folder as this HTML file -->
+        <img src="vada-hero.jpg" alt="Vada Chennai">
+
+        <div class="overlay"></div>
+
+        <div class="hero-tag">
+            North Chennai • 1987–2003
+        </div>
+
+    </div>
+
+    <div class="info">
+
+        <h1 class="title">VADA CHENNAI</h1>
+
+        <p class="tagline">
+            "Every alley has a story. Every story ends in blood."
+        </p>
+
+        <div class="details">
+
+            <p><span>Hero :</span> Dhanush</p>
+
+            <p><span>Director :</span> Vetrimaaran</p>
+
+            <p><span>Language :</span> Tamil</p>
+
+            <p><span>Genre :</span> Action • Crime • Drama</p>
+
+            <p><span>Release :</span> October 17, 2018</p>
+
+            <p><span>Certificate :</span> A (18+)</p>
+
+        </div>
+
+        <button type="button"
+            onclick="window.open('https://www.youtube.com/watch?v=q5GG5HJ1hVk','_blank')">
+            ▶ Watch Trailer
+        </button>
+
+    </div>
+
+</div>
+
+</body>
+</html>
